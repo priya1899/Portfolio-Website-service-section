@@ -1,0 +1,40 @@
+@import url('https://fonts.googleapis.com/css2?family=Bree+Serif&family=Caveat:wght@400;700&family=Lobster&family=Monoton&family=Open+Sans:ital,wght@0,400;0,700;1,400;1,700&family=Playfair+Display+SC:ital,wght@0,400;0,700;1,700&family=Playfair+Display:ital,wght@0,400;0,700;1,700&family=Roboto:ital,wght@0,400;0,700;1,400;1,700&family=Source+Sans+Pro:ital,wght@0,400;0,700;1,700&family=Work+Sans:ital,wght@0,400;0,700;1,700&display=swap');
+
+.bg-container {
+    background-color: #52606d;
+    padding: 20px;
+}
+
+.services {
+    color: #cced00;
+    font-size: 20px;
+}
+
+.whatido {
+    color: white;
+    font-size: 40px;
+}
+
+.card-container {
+    background-color: #323f4b;
+    padding: 15px;
+    margin-bottom: 20px;
+    border-radius: 10px;
+    margin-right: 15px;
+}
+
+.card-pic {
+    height: 35px;
+    width: 30px;
+}
+
+.card-heading {
+    font-size: 20px;
+    color: white;
+    padding-top: 10px;
+}
+
+.card-paragraph {
+    color: #9aa5b1;
+    font-size: 15px;
+}
